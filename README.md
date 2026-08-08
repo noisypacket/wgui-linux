@@ -2,7 +2,7 @@
 
 WireGuard GUI - installation
 
-The supplied setup script now performs the permission and launcher setup.
+The supplied setup script performs the permissions and launcher setup.
 
 1. Keep these files together in the same folder:
    - wgui.py
@@ -19,7 +19,7 @@ The supplied setup script now performs the permission and launcher setup.
 
 5. Start "WireGuard GUI" from the application menu or the desktop shortcut.
 
-The setup script is safe to run again. It:
+The setup script will:
    - checks that WireGuard, Python GTK, and PolicyKit are available;
    - adds the desktop user to the wireguard group;
    - secures /etc/wireguard as root:wireguard with mode 750;
@@ -33,7 +33,4 @@ If prerequisites are missing on Ubuntu, Debian, or Linux Mint, run:
 
 Then run the setup script again.
 
-Security note:
-The old passwordless sudo rules for tee and rm are no longer needed. Tunnel
-configuration editing continues to use PolicyKit and may show an administrator
-authentication prompt.
+
