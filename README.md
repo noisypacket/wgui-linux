@@ -1,3 +1,5 @@
+![WireGuard GUI screenshot](Wgui.png)
+
 WireGuard GUI - installation
 
 The supplied setup script now performs the permission and launcher setup.
